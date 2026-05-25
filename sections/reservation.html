@@ -1,0 +1,111 @@
+<section id="reservation" class="section">
+  <div class="section-inner">
+    <div class="reservation-grid">
+      <div class="reservation-info">
+        <p class="section-label">Get in touch</p>
+        <h2 class="section-title">Reserve Your Table</h2>
+        <p class="section-subtitle">Book a table, place a takeaway order, or reach us for event catering — we're just a call or message away.</p>
+
+        <div class="res-contacts">
+          <a href="tel:+91XXXXXXXXXX" class="res-contact-item">
+            <div class="res-contact-icon">📞</div>
+            <div>
+              <div class="res-contact-label">Call us directly</div>
+              <div class="res-contact-value">+91 XXXXX XXXXX</div>
+            </div>
+          </a>
+          <a href="https://wa.me/91XXXXXXXXXX" class="res-contact-item" target="_blank" rel="noopener">
+            <div class="res-contact-icon">💬</div>
+            <div>
+              <div class="res-contact-label">WhatsApp for takeaway orders</div>
+              <div class="res-contact-value">Chat with us on WhatsApp</div>
+            </div>
+          </a>
+          <a href="mailto:info@spicegarden.in" class="res-contact-item">
+            <div class="res-contact-icon">✉️</div>
+            <div>
+              <div class="res-contact-label">Email for events &amp; catering</div>
+              <div class="res-contact-value">info@spicegarden.in</div>
+            </div>
+          </a>
+        </div>
+
+        <div class="hero-badges">
+          <span class="hero-badge"><span class="badge-icon">⏱️</span> Quick confirmation</span>
+          <span class="hero-badge"><span class="badge-icon">🪑</span> Up to 50 seats</span>
+          <span class="hero-badge"><span class="badge-icon">🎉</span> Events welcome</span>
+        </div>
+      </div>
+
+      <div class="res-form">
+        <div class="res-form-title">Book a Table</div>
+        <form id="booking-form" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="f-name">Your Name</label>
+              <input type="text" id="f-name" name="name" placeholder="Full name" required />
+            </div>
+            <div class="form-group">
+              <label for="f-phone">Phone Number</label>
+              <input type="tel" id="f-phone" name="phone" placeholder="+91 XXXXX XXXXX" required />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="f-date">Date</label>
+              <input type="date" id="f-date" name="date" required />
+            </div>
+            <div class="form-group">
+              <label for="f-time">Time</label>
+              <select id="f-time" name="time" required>
+                <option value="">Select time</option>
+                <option value="11:00">11:00 AM</option>
+                <option value="12:00">12:00 PM</option>
+                <option value="13:00">01:00 PM</option>
+                <option value="14:00">02:00 PM</option>
+                <option value="19:00">07:00 PM</option>
+                <option value="20:00">08:00 PM</option>
+                <option value="21:00">09:00 PM</option>
+                <option value="22:00">10:00 PM</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="f-guests">Number of Guests</label>
+              <select id="f-guests" name="guests" required>
+                <option value="">Select guests</option>
+                <option value="1">1 person</option>
+                <option value="2">2 people</option>
+                <option value="3">3 people</option>
+                <option value="4">4 people</option>
+                <option value="5-8">5–8 people</option>
+                <option value="9+">9+ people (party)</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="f-occasion">Occasion (optional)</label>
+              <select id="f-occasion" name="occasion">
+                <option value="">None</option>
+                <option value="birthday">Birthday</option>
+                <option value="anniversary">Anniversary</option>
+                <option value="business">Business dinner</option>
+                <option value="family">Family gathering</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="f-note">Special requests</label>
+            <textarea id="f-note" name="note" rows="3" placeholder="Any dietary needs, seating preference, or special requests..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full" style="margin-top:0.5rem;">
+            Confirm Booking
+          </button>
+        </form>
+        <div class="form-success" id="form-success">
+          ✓ Booking received! We'll call you shortly to confirm.
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
